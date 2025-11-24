@@ -1,4 +1,4 @@
-class LooAT101 < Formula
+class Loo < Formula
   desc "A DNS Query Tool"
   homepage "https://github.com/yonomesh/loo"
   url "https://github.com/yonomesh/loo/releases/download/v1.0.1/loo-darwin-arm64-1.0.1.tar.gz"
